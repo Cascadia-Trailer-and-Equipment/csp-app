@@ -1,0 +1,21 @@
+body {
+    font-family: system-ui, sans-serif;
+    background: #f4f4f4;
+    color: #222;
+    margin: 0;
+}
+
+main {
+    max-width: 700px;
+    margin: 80px auto;
+    padding: 2rem;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.08);
+}
+
+button {
+    padding: 12px 24px;
+    font-size: 1rem;
+    cursor: pointer;
+}
