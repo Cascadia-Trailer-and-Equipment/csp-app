@@ -4,22 +4,56 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cascadia Service Platform</title>
-
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-    <main>
-        <h1>Cascadia Service Platform</h1>
+    <main class="app-shell">
+        <section id="homeScreen">
+            <p class="eyebrow">Cascadia Trailer & Equipment</p>
+            <h1>Cascadia Service Platform</h1>
+            <p class="subtitle">Technician-built software for RV service.</p>
 
-        <p>Technician-built software for RV service.</p>
+            <button id="newInspection" type="button">
+                New Inspection
+            </button>
+        </section>
 
-        <button id="newInspection">
-            New Inspection
-        </button>
+        <section id="inspectionScreen" hidden>
+            <button id="backButton" class="secondary-button" type="button">
+                ← Back
+            </button>
+
+            <h2>New Inspection</h2>
+
+            <form id="inspectionForm">
+                <label for="customerName">Customer name</label>
+                <input
+                    id="customerName"
+                    name="customerName"
+                    type="text"
+                    autocomplete="name"
+                    required
+                >
+
+                <label for="vin">VIN</label>
+                <input
+                    id="vin"
+                    name="vin"
+                    type="text"
+                    maxlength="17"
+                    autocomplete="off"
+                >
+
+                <button type="submit">
+                    Continue
+                </button>
+            </form>
+
+            <p id="formMessage" role="status"></p>
+        </section>
     </main>
 
     <script src="app.js"></script>
-
 </body>
 </html>
